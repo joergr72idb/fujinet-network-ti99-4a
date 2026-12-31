@@ -91,4 +91,6 @@ offered to TIPI itself; then nobody needs the plugin.
 
 Found on the way: libti99ALL's `memcpy` and `memset` lose the last byte (even address, odd length); repaired in the kit.
 
-Next: TCP server (TIPI's commands 5 to 7), HTTP and JSON from the CPC version, then the Quest client.
+The Quest of the Four client runs on it in MAME (31 Dec 2026, `quest-of-the-four/clients/ti99`).
+
+Next: TCP server (TIPI's commands 5 to 7), HTTP and JSON from the CPC version.

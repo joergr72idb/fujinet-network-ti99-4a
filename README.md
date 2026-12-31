@@ -68,6 +68,8 @@ It needs the kit `development-kit-ti99-4a-and-tipi` next to this folder, with it
 make test       # the tests in the kit's MAME, without and with the plugin, about half a minute
 ```
 
+A program with one connection saves 800 bytes of variables with `-DFN_UNITS=1`.
+
 The tests are the TCP client tests of the Spectrum version (reading and writing in pieces, waiting reads, host
 names, line ends, error cases), and a server that closes and three connections at the same time.
 

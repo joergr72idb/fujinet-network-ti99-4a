@@ -24,7 +24,10 @@
 #ifndef FN_TXBUF
 #define FN_TXBUF 128            /* bytes sent with one message */
 #endif
-#define UNITS    4
+#ifndef FN_UNITS
+#define FN_UNITS 4              /* N1: to N4:; a program with one connection saves memory with -DFN_UNITS=1 */
+#endif
+#define UNITS    FN_UNITS
 #define FN_HOST  64             /* longest host name + 1 */
 
 #define T_TCP    0x22           /* TIPI's messages: TCP */
