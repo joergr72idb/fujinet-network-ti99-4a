@@ -1,4 +1,6 @@
-# Plan: fujinet-network for the TI-99/4A + TIPI (idea of 2026-12-31, nothing built yet)
+# Plan: fujinet-network for the TI-99/4A + TIPI (idea of 2026-12-31)
+
+The TCP client is built; the notes at the end say what is done and what comes next.
 
 The same calls as fujinet-lib (`network_open`, `network_read_nb`, ...), carried out by a TIPI
 (Raspberry Pi on the TI). Third of its kind after fujinet-network-cpc (M4) and
@@ -71,7 +73,7 @@ and its own HTTP/1.0 on top. How it notices the end of an answer (problem 1) was
 
 TIPI's ready-made program (`setup/bin/NET/TELNET`, EA5) in the kit's MAME, through the emulated TIPI card and TIPI's own
 service on this PC, to a TCP server on this PC: connect, text in both directions, refused connection ("Error connecting").
-Everything is in `ti99-trial/tipi/`: `service.sh` (only 127.0.0.1, `TIPI_BIND_LOCAL=1`), `echo.py`, `shot.sh`.
+The kit does the same now with `TIPI=1`: `tools/setup-tipi.sh`, `tools/tipi.sh` (only 127.0.0.1, `TIPI_BIND_LOCAL=1`).
 
 - The card's ROM is built from hardware/dsr with xdt99. MAME reports a wrong checksum (the build date is in the ROM), and runs.
 - `-conn rpi.localhost` needs an empty file `rpi.localhost` in the current folder.
